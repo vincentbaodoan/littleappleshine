@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Little Apple Shine | Professional Cleaning Services</title>
+    <meta
+      name="description"
+      content="Little Apple Shine provides reliable residential and commercial cleaning services you can trust."
+    />
+    <link rel="stylesheet" href="./dist/styles.css" />
+  </head>
+
+  <body class="bg-white text-zinc-900 antialiased">
+    <!-- Header -->
+    <header
+      class="site-header flex justify-center md:justify-between items-center"
+    >
+      <!-- DESKTOP ONLY: Logo + Name -->
+      <div class="hidden md:flex items-center gap-3">
+        <img
+          src="./assets/logo-icon.png"
+          alt="Little Apple Shine logo"
+          class="h-10 w-auto"
+        />
+        <span class="logo">Little Apple Shine</span>
+      </div>
+
+      <!-- NAV (VISIBLE ON ALL, CENTERED ON MOBILE) -->
+      <nav class="flex gap-6">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- DESKTOP ONLY: Phone -->
+      <a href="tel:+17855413519" class="hidden md:block nav-link">
+        (785) 541-3519
+      </a>
+    </header>
+
+    <!-- HERO / RED GRADIENT -->
+    <section class="section-red">
+      <div class="section-inner">
+        <!-- HERO GRID -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center text-center md:text-left"
+        >
+          <!-- Hero Text -->
+          <div class="text-center md:text-left">
+            <h1 class="hero-title">
+              Professional Cleaning Services<br />
+              <span class="gradient-text">You Can Trust</span>
+            </h1>
+
+            <p class="hero-subtitle">
+              Little Apple Shine delivers dependable, detailed residential and
+              commercial cleaning services designed to make your space feel
+              fresh and stress-free.
+            </p>
+
+            <div class="flex gap-4 justify-center md:justify-start mt-8">
+              <a href="#contact" class="btn-primary">Contact Us</a>
+              <a href="#about" class="btn-secondary">About Us</a>
+            </div>
+          </div>
+          <!-- FULL LOGO (CENTERED, SPANS BOTH COLUMNS) -->
+          <img
+            src="./assets/logo-full.png"
+            alt="Little Apple Shine"
+            class="h-52 md:h-80 mx-auto md:mx-0 mb-0 md:mb-0 order-first md:order-last"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES / WHITE -->
+    <section id="services" class="section-bg1">
+      <div
+        class="section-inner grid grid-cols-1 md:grid-cols-2 gap-16 items-start text-center md:text-left"
+      >
+        <!-- LEFT: Services -->
+        <div>
+          <h2 class="section-title text-left md:text-left">Our Services</h2>
+
+          <p class="section-text text-left md:text-left">
+            We offer flexible cleaning solutions tailored to your needs. Whether
+            you need routine maintenance or a deep clean, we’ve got you covered.
+          </p>
+
+          <ul class="mt-10 space-y-4">
+            <li class="service-bubble">Residential home cleaning</li>
+            <li class="service-bubble">Commercial and office cleaning</li>
+            <li class="service-bubble">Deep cleaning services</li>
+            <li class="service-bubble">Move-in / move-out cleaning</li>
+            <li class="service-bubble">Custom cleaning plans</li>
+          </ul>
+        </div>
+        <!-- RIGHT: Why Choose Us -->
+        <div class="flex justify-center">
+          <div class="hero-card w-full max-w-md mx-auto">
+            <h3 class="text-lg font-semibold mb-4 text-black">Why Choose Us</h3>
+
+            <ul class="space-y-2 text-black/90 text-sm">
+              <li>✔ Reliable & on-time service</li>
+              <li>✔ Thorough attention to detail</li>
+              <li>✔ Locally owned & trusted</li>
+            </ul>
+
+            <div
+              class="mt-6 inline-block px-4 py-2 rounded-full bg-zinc-100 text-black text-sm backdrop-blur"
+            >
+              🌱 Eco-friendly cleaning supplies
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / RED -->
+    <section id="about" class="section-red">
+      <div class="section-inner">
+        <img
+          src="./assets/logo-icon.png"
+          alt="Little Apple Shine mascot"
+          class="mx-auto mb-8 w-60"
+        />
+
+        <h2 class="hero-title">About Little Apple Shine</h2>
+
+        <p class="hero-subtitle max-w-3xl">
+          Little Apple Shine was built on the belief that a clean space creates
+          peace of mind. Our team is committed to high standards, honest
+          service, and attention to detail. We take pride in every home and
+          business we clean.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT / WHITE -->
+    <!-- CONTACT / WHITE -->
+    <section id="contact" class="section-white">
+      <div class="section-inner">
+        <h2 class="section-title">Contact Us</h2>
+
+        <p class="section-text mb-12">
+          Ready to get started or have questions? Reach out and we’ll be happy
+          to help.
+        </p>
+
+        <form
+          action="https://formsubmit.co/littleappleshinecleaningllc@gmail.com"
+          method="POST"
+          class="max-w-lg mx-auto space-y-5"
+        >
+          <!-- FormSubmit settings -->
+          <input
+            type="hidden"
+            name="_subject"
+            value="New Website Contact Request"
+          />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+
+          <input
+            type="text"
+            name="name"
+            placeholder="Your Name"
+            class="form-input"
+            required
+          />
+
+          <input
+            type="email"
+            name="email"
+            placeholder="Your Email"
+            class="form-input"
+            required
+          />
+
+          <textarea
+            name="message"
+            rows="5"
+            placeholder="How can we help?"
+            class="form-input"
+            required
+          ></textarea>
+
+          <button type="submit" class="btn-primary w-full">Send Message</button>
+        </form>
+
+        <p class="text-zinc-500 mt-8">
+          Email Us:
+          <a
+            href="mailto:littleappleshinecleaningllc@gmail.com"
+            class="text-red-600 font-medium"
+          >
+            littleappleshinecleaningllc@gmail.com
+          </a>
+        </p>
+
+        <p class="text-zinc-500 mt-4">
+          Call Us:
+          <a href="tel:+17855413519" class="text-red-600 font-medium">
+            (785) 541-3519
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <img
+        src="./assets/logo-full.png"
+        alt="Little Apple Shine"
+        class="mx-auto mb-4 h-20"
+      />
+      © 2026 Little Apple Shine. All rights reserved.
+    </footer>
+  </body>
+</html>
